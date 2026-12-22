@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==75.3.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cryptocore"
+version = "8.0.0"
+description = "Учебная CLI-утилита AES, хешей, HMAC, CMAC, AEAD и PBKDF2-HMAC-SHA256."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pycryptodome==3.23.0",
+]
+
+[project.scripts]
+cryptocore = "cryptocore.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

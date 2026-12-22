@@ -1,0 +1,82 @@
+{
+  "python": "3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "note": "One run; wall-clock time; no warmup; educational Python implementation",
+  "results": [
+    {
+      "kind": "aes",
+      "mode": "ecb",
+      "bytes": 65536,
+      "seconds": 0.007895900000000011,
+      "MiB_per_second": 7.915500449600414,
+      "decrypt_seconds": 0.006473599999999996,
+      "decrypt_MiB_per_second": 9.654597132970842
+    },
+    {
+      "kind": "aes",
+      "mode": "cbc",
+      "bytes": 65536,
+      "seconds": 0.014610700000000004,
+      "MiB_per_second": 4.277686900696064,
+      "decrypt_seconds": 0.013728400000000002,
+      "decrypt_MiB_per_second": 4.552606276040907
+    },
+    {
+      "kind": "aes",
+      "mode": "cfb",
+      "bytes": 65536,
+      "seconds": 0.014094699999999988,
+      "MiB_per_second": 4.434290903673015,
+      "decrypt_seconds": 0.014083700000000005,
+      "decrypt_MiB_per_second": 4.437754283320433
+    },
+    {
+      "kind": "aes",
+      "mode": "ofb",
+      "bytes": 65536,
+      "seconds": 0.014143299999999998,
+      "MiB_per_second": 4.419053544787992,
+      "decrypt_seconds": 0.013732099999999997,
+      "decrypt_MiB_per_second": 4.5513796141886536
+    },
+    {
+      "kind": "aes",
+      "mode": "ctr",
+      "bytes": 65536,
+      "seconds": 0.015160000000000007,
+      "MiB_per_second": 4.122691292875988,
+      "decrypt_seconds": 0.014855300000000016,
+      "decrypt_MiB_per_second": 4.20725263037434
+    },
+    {
+      "kind": "aes",
+      "mode": "gcm",
+      "bytes": 65536,
+      "seconds": 0.08769350000000004,
+      "MiB_per_second": 0.7127096078956818,
+      "decrypt_seconds": 0.0895435,
+      "decrypt_MiB_per_second": 0.6979847783479538
+    },
+    {
+      "kind": "hash",
+      "algorithm": "sha256",
+      "bytes": 65536,
+      "seconds": 0.1450248,
+      "MiB_per_second": 0.4309607736056178
+    },
+    {
+      "kind": "hash",
+      "algorithm": "sha3-256",
+      "bytes": 65536,
+      "seconds": 0.2384965,
+      "MiB_per_second": 0.26205835305759206
+    },
+    {
+      "kind": "pbkdf2",
+      "iterations": 1,
+      "length": 32,
+      "seconds": 0.0006526000000000032
+    }
+  ]
+}

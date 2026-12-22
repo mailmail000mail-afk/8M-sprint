@@ -1,0 +1,82 @@
+{
+  "python": "3.9.13 (tags/v3.9.13:6de2ca5, May 17 2022, 16:36:42) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "note": "One run; wall-clock time; no warmup; educational Python implementation",
+  "results": [
+    {
+      "kind": "aes",
+      "mode": "ecb",
+      "bytes": 65536,
+      "seconds": 0.0432632,
+      "MiB_per_second": 1.444645795965162
+    },
+    {
+      "kind": "aes",
+      "mode": "cbc",
+      "bytes": 65536,
+      "seconds": 0.027911699999999984,
+      "MiB_per_second": 2.239204347997436
+    },
+    {
+      "kind": "aes",
+      "mode": "cfb",
+      "bytes": 65536,
+      "seconds": 0.029080499999999954,
+      "MiB_per_second": 2.1492065129554203
+    },
+    {
+      "kind": "aes",
+      "mode": "ofb",
+      "bytes": 65536,
+      "seconds": 0.030161300000000058,
+      "MiB_per_second": 2.0721918484945903
+    },
+    {
+      "kind": "aes",
+      "mode": "ctr",
+      "bytes": 65536,
+      "seconds": 0.028576599999999952,
+      "MiB_per_second": 2.1871041341517223
+    },
+    {
+      "kind": "aes",
+      "mode": "gcm",
+      "bytes": 65536,
+      "seconds": 0.14044350000000005,
+      "MiB_per_second": 0.44501881539551474
+    },
+    {
+      "kind": "hash",
+      "algorithm": "sha256",
+      "bytes": 65536,
+      "seconds": 0.24183579999999993,
+      "MiB_per_second": 0.25843981742984296
+    },
+    {
+      "kind": "hash",
+      "algorithm": "sha3-256",
+      "bytes": 65536,
+      "seconds": 0.40904450000000003,
+      "MiB_per_second": 0.1527951115343196
+    },
+    {
+      "kind": "pbkdf2",
+      "iterations": 10000,
+      "length": 32,
+      "seconds": 5.1802962
+    },
+    {
+      "kind": "pbkdf2",
+      "iterations": 100000,
+      "length": 32,
+      "seconds": 55.254300400000005
+    },
+    {
+      "kind": "pbkdf2",
+      "iterations": 1000000,
+      "length": 32,
+      "seconds": 426.4487757
+    }
+  ]
+}
